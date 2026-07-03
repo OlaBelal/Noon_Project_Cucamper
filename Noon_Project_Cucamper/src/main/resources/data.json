@@ -1,0 +1,7 @@
+{
+  "minPrice": "1000",
+  "maxPrice": "3000",
+  "searchKeyword": "Headphones",
+  "searchKeyword2":"hair mask",
+  "invalidSearchKeyword": "###xyz123!!!"
+}
